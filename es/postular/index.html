@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Postularme — Marktpeil</title>
+<meta name="description" content="Formulario de postulación. Sin documentos, sin datos bancarios, sin costos.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://donoldnew.github.io/marktpeil/es/postular/">
+<meta property="og:title" content="Postularme — Marktpeil">
+<meta property="og:description" content="Formulario de postulación. Sin documentos, sin datos bancarios, sin costos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://donoldnew.github.io/marktpeil/es/postular/">
+<meta property="og:site_name" content="Marktpeil">
+<meta property="og:locale" content="es_LA">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="site-head" id="head">
+  <div class="wrap bar">
+    <a class="brand" href="../../es/">Marktpeil<span>.</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav" aria-label="Navegación principal">
+      <a href="../../es/como-funciona/">Cómo funciona</a>
+      <a href="../../es/pagos/">Pago</a>
+      <a href="../../es/seguridad/">Seguridad</a>
+      <a href="../../es/quienes-somos/">Quiénes somos</a>
+      <a class="langswitch" href="../../">Für Unternehmen · Deutsch</a>
+      <a class="btn btn-primary" href="../../es/postular/">Postularme</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Postulación</p>
+    <h1>Siete datos y listo.</h1>
+    <p class="lede">No pedimos documento, ni foto, ni fecha de nacimiento, ni datos bancarios. Respondemos por correo en hasta 5 días hábiles, también si la respuesta es no.</p>
+  </div>
+</section>
+<section class="tight">
+  <div class="wrap cols c2">
+    <div>
+      <form id="leadform" method="post" action="/api/anfrage" novalidate>
+        <input type="hidden" name="formular" value="bewerber-es">
+        <div class="field"><label for="nombre">Nombre completo <span class="req">*</span></label><input id="nombre" name="nombre" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="pais">País <span class="req">*</span></label>
+          <select id="pais" name="pais" required><option value="">Elegí una opción</option><option>Colombia</option><option>Argentina</option><option>Otro</option></select></div>
+        <div class="field"><label for="correo">Correo electrónico <span class="req">*</span></label><input id="correo" name="correo" type="email" autocomplete="email" required>
+          <p class="hint">Por acá te respondemos. Revisá también la carpeta de spam.</p></div>
+        <div class="field"><label for="whatsapp">WhatsApp <span class="small">(opcional)</span></label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel">
+          <p class="hint">Solo lo usamos para coordinar <strong>después</strong> de tu postulación. El primer contacto siempre es por correo.</p></div>
+        <div class="field"><label for="disponibilidad">Disponibilidad por semana <span class="req">*</span></label>
+          <select id="disponibilidad" name="disponibilidad" required><option value="">Elegí una opción</option><option>8 a 12 horas</option><option>12 a 20 horas</option><option>20 a 30 horas</option><option>más de 30 horas</option></select></div>
+        <div class="field"><label for="experiencia">Experiencia con planillas <span class="req">*</span></label>
+          <select id="experiencia" name="experiencia" required><option value="">Elegí una opción</option><option>Ninguna, pero aprendo rápido</option><option>Básica (sé cargar y ordenar datos)</option><option>Buena (filtros, fórmulas simples)</option><option>Avanzada (trabajé con bases de datos)</option></select></div>
+        <div class="field"><label for="equipo">Equipo y conexión <span class="req">*</span></label>
+          <select id="equipo" name="equipo" required><option value="">Elegí una opción</option><option>Computadora propia e internet estable</option><option>Computadora compartida, internet estable</option><option>Solo celular</option></select></div>
+        <div class="field"><label class="consent"><input type="checkbox" name="consentimiento" required> Acepto que mis datos se usen para este proceso de selección, según la <a href="../../es/privacidad/">política de privacidad</a>. <span class="req">*</span></label></div>
+        <div class="hp"><label for="ciudad_extra">Ciudad</label><input id="ciudad_extra" name="ciudad_extra" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary" type="submit">Enviar postulación</button>
+        <p class="formmsg" id="formmsg" role="status"></p>
+      </form>
+    </div>
+    <div>
+      <div class="note"><p><strong>Antes de enviar:</strong> el pago es de 5 USD por cada 120 empresas aprobadas, el día 10 de cada mes. Está publicado en <a href="../../es/pagos/">Pago</a> a propósito, para que decidas con el número delante.</p></div>
+      <h3>Qué sigue</h3>
+      <ol class="steps">
+        <li><strong>Respuesta por correo</strong> en hasta 5 días hábiles, desde @donoldnew.github.io/marktpeil.</li>
+        <li><strong>Prueba de 20 empresas</strong>, pagada, con instrucciones por escrito.</li>
+        <li><strong>Contrato</strong> con valor por tanda y fecha de pago. Recién ahí pedimos datos para pagarte.</li>
+      </ol>
+      <ul class="plain nos">
+        <li>No pedimos dinero</li>
+        <li>No pedimos documento ni datos bancarios ahora</li>
+        <li>No pedimos contraseñas ni acceso a tus cuentas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p><strong>Marktpeil UG (haftungsbeschränkt)</strong><br>
+        ⟨Strasse und Hausnummer eintragen⟩<br>⟨PLZ und Ort eintragen⟩<br>
+        <a href="mailto:kontakt@marktpeil.de">kontakt@marktpeil.de</a></p>
+        <p class="small">Somos una empresa alemana registrada. Nunca pedimos dinero, ni documentos de identidad, ni datos bancarios antes de firmar un contrato.</p>
+      </div>
+      <div>
+        <p class="eyebrow">El trabajo</p>
+        <ul>
+          <li><a href="../../es/como-funciona/">Cómo funciona</a></li>
+          <li><a href="../../es/pagos/">Pago</a></li>
+          <li><a href="../../es/preguntas/">Preguntas</a></li>
+          <li><a href="../../es/postular/">Postularme</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow">Confianza</p>
+        <ul>
+          <li><a href="../../es/seguridad/">Aviso de seguridad</a></li>
+          <li><a href="../../es/quienes-somos/">Quiénes somos</a></li>
+          <li><a href="../../es/privacidad/">Privacidad</a></li>
+          <li><a href="../../impressum/">Impressum (DE)</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 Marktpeil UG (haftungsbeschränkt) · ⟨Registergericht und Registernummer eintragen⟩ · Este sitio no usa cookies ni herramientas de seguimiento.</p>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

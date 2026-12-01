@@ -1,0 +1,167 @@
+/* ——— Marktpeil. Deutsches Fachdienstleister-Layout: Satzspiegel, Haarlinien, keine Kacheloptik.
+       Keine externen Requests: keine Webfonts, kein CDN, kein Tracking. ——— */
+:root{
+  --ink:#15191e; --ink-2:#434b55; --ink-3:#6b7480;
+  --paper:#f6f5f2; --paper-2:#efede8; --line:#d5d0c6; --line-2:#bfb8aa;
+  --accent:#1e3a52; --accent-ink:#17304a; --label:#7a6a4e;
+  --warn:#8a3b2a; --ok:#2a5c3c;
+  --wrap:1060px; --measure:70ch;
+  --f-display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --f-text:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ink:#e6e3dd; --ink-2:#b2ada4; --ink-3:#8b857c;
+    --paper:#0f1317; --paper-2:#161b20; --line:#2a3139; --line-2:#3a434d;
+    --accent:#8fb4d0; --accent-ink:#a9c8de; --label:#b09a71;
+    --warn:#d98e74; --ok:#79b492;
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#e6e3dd; --ink-2:#b2ada4; --ink-3:#8b857c;
+  --paper:#0f1317; --paper-2:#161b20; --line:#2a3139; --line-2:#3a434d;
+  --accent:#8fb4d0; --accent-ink:#a9c8de; --label:#b09a71;
+  --warn:#d98e74; --ok:#79b492;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 var(--f-text);overflow-x:hidden}
+@media (min-width:900px){body{font-size:17px}}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:16px}
+@media (min-width:720px){.wrap{padding-inline:40px}}
+
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:600;line-height:1.22;letter-spacing:-.005em;margin:0 0 .55em}
+h1{font-size:1.72rem;max-width:24ch}
+@media (min-width:720px){h1{font-size:2.1rem}}
+h2{font-size:1.34rem;margin-top:0}
+h3{font-size:1.06rem;font-family:var(--f-text);font-weight:700;letter-spacing:0}
+p,ul,ol,dl{margin:0 0 1.05em;max-width:var(--measure)}
+a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:3px}
+small,.small{font-size:.86rem;color:var(--ink-3)}
+.lede{font-size:1.06rem;color:var(--ink-2);max-width:62ch}
+@media (min-width:720px){.lede{font-size:1.12rem}}
+.eyebrow{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;color:var(--label);font-weight:700;margin:0 0 1.1em}
+hr{border:0;border-top:1px solid var(--line);margin:0}
+
+/* Kopf: Zeitungs-Masthead statt Produktleiste */
+.site-head{background:var(--paper);border-bottom:1px solid var(--line-2)}
+.site-head .bar{display:flex;align-items:baseline;gap:18px;padding:18px 0 14px}
+.brand{font-family:var(--f-display);font-size:1.3rem;font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:.005em;white-space:nowrap}
+.brand span{color:var(--label)}
+.nav{margin-left:auto;display:flex;align-items:baseline;gap:2px;flex-wrap:wrap}
+.nav a{color:var(--ink-2);text-decoration:none;padding:6px 11px;font-size:.93rem}
+.nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.nav a[aria-current="page"]{color:var(--ink);font-weight:600}
+.nav .langswitch{font-size:.84rem;color:var(--ink-3);border-left:1px solid var(--line);margin-left:8px;padding-left:14px}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line-2);color:var(--ink);padding:7px 13px;font:inherit;font-size:.88rem}
+@media (max-width:1060px){
+  .menu-btn{display:block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:10px}
+  .nav a{padding:11px 0;border-top:1px solid var(--line)}
+  .nav .langswitch{border-left:0;margin-left:0;padding-left:0}
+  .nav a.btn{border:1px solid var(--accent);margin-top:12px;padding:11px 18px;text-align:center}
+  .site-head.open .nav{display:flex}
+  .site-head .bar{flex-wrap:wrap;gap:10px}
+}
+
+/* Knöpfe: rechteckig, ohne Schatten */
+.btn{display:inline-block;padding:11px 20px;font:inherit;font-size:.95rem;font-weight:600;text-decoration:none;border:1px solid var(--accent);cursor:pointer;line-height:1.3;border-radius:0}
+.btn-primary{background:var(--accent);color:var(--paper)}
+.btn-primary:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+.btn-ghost{background:none;color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--ink);background:var(--paper-2)}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:1.5em 0 .4em}
+.arrowlink{font-weight:600;text-decoration:none;border-bottom:1px solid var(--line-2);padding-bottom:2px}
+.arrowlink::after{content:" \2192"}
+.arrowlink:hover{border-bottom-color:var(--accent)}
+
+/* Abschnitte: durch Linien getrennt, nicht durch Kacheln */
+section{padding:clamp(34px,4.4vw,56px) 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.hero{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(28px,3.4vw,44px)}
+.secnum{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;color:var(--ink-3);font-weight:700;display:block;margin-bottom:1.5em;padding-bottom:.5em;border-bottom:1px solid var(--line)}
+.alt{background:var(--paper-2)}
+
+/* Faktenkasten statt Kennzahlen-Parade */
+.facts{border-top:2px solid var(--ink);border-bottom:1px solid var(--line-2);margin:1.8em 0 0;max-width:none}
+.facts dl{display:grid;margin:0;max-width:none}
+@media (min-width:700px){.facts dl{grid-template-columns:repeat(4,1fr)}}
+.facts div{padding:14px 18px 15px;border-bottom:1px solid var(--line)}
+@media (min-width:700px){.facts div{border-bottom:0;border-right:1px solid var(--line)}.facts div:last-child{border-right:0}}
+.facts dt{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);font-weight:700;margin-bottom:5px}
+.facts dd{margin:0;font-weight:600;font-size:1.02rem}
+.facts dd span{display:block;font-weight:400;font-size:.85rem;color:var(--ink-3);margin-top:3px}
+
+/* Spalten ohne Rahmen */
+.cols{display:grid;gap:clamp(22px,3vw,44px)}
+@media (min-width:760px){.c2{grid-template-columns:repeat(2,1fr)}.c3{grid-template-columns:repeat(3,1fr)}}
+.cols > div > :last-child{margin-bottom:0}
+.block{border-top:1px solid var(--line);padding-top:16px}
+.block h3{margin-bottom:.35em}
+.block p{margin-bottom:.6em}
+
+/* Beschreibungsliste als Leistungsträger */
+.defs{max-width:none;margin:0}
+.defs > div{display:grid;gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}
+@media (min-width:760px){.defs > div{grid-template-columns:minmax(170px,.32fr) 1fr}}
+.defs dt{font-weight:700}
+.defs dd{margin:0;color:var(--ink-2)}
+.defs dd p{margin:0 0 .4em}
+.defs dd p:last-child{margin:0}
+
+.steps{list-style:none;padding:0;counter-reset:s;max-width:none}
+.steps li{counter-increment:s;border-top:1px solid var(--line);padding:16px 0 16px 46px;position:relative}
+.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:17px;font-size:.78rem;letter-spacing:.1em;color:var(--label);font-weight:700}
+.steps strong{display:block;margin-bottom:2px}
+.steps li p{margin:0;color:var(--ink-2)}
+
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:9px 0 9px 20px;border-top:1px solid var(--line);position:relative;max-width:var(--measure)}
+ul.plain li::before{content:"";position:absolute;left:0;top:1.17em;width:9px;height:1px;background:var(--line-2)}
+ul.nos li::before{content:"\00d7";background:none;left:1px;top:.75em;color:var(--warn);font-weight:700;width:auto;height:auto}
+
+.table{width:100%;border-collapse:collapse;font-size:.95rem;max-width:none}
+.table th,.table td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.table thead th{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);border-bottom:1px solid var(--line-2)}
+.table tbody tr:last-child td{border-bottom:1px solid var(--line-2)}
+.table td.num,.table th.num{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}
+.scroll-x{overflow-x:auto}
+
+.note{border-left:2px solid var(--accent);padding:2px 0 2px 18px;margin:1.6em 0;color:var(--ink-2)}
+.note.warn{border-left-color:var(--warn)}
+.note :last-child{margin-bottom:0}
+.footnote{font-size:.84rem;color:var(--ink-3);border-top:1px solid var(--line);padding-top:12px;margin-top:2em}
+
+details{border-top:1px solid var(--line);padding:13px 0;max-width:var(--measure)}
+details summary{cursor:pointer;font-weight:600;list-style:none;display:flex;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+";color:var(--label);font-weight:700;flex:0 0 auto}
+details[open] summary::before{content:"\2013"}
+details p{margin:.6em 0 0 24px;color:var(--ink-2)}
+
+/* Formular */
+form{max-width:520px}
+.field{margin-bottom:17px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px}
+label .req{color:var(--warn)}
+input,select,textarea{width:100%;padding:11px 12px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line-2);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+textarea{min-height:110px;resize:vertical}
+.hint{font-size:.82rem;color:var(--ink-3);margin-top:5px;max-width:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.consent input{width:17px;height:17px;flex:0 0 auto;margin-top:3px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.formmsg{margin-top:14px;padding:11px 14px;display:none;max-width:none}
+.formmsg.ok{display:block;border-left:2px solid var(--ok);color:var(--ok)}
+.formmsg.err{display:block;border-left:2px solid var(--warn);color:var(--warn)}
+
+.site-foot{border-top:2px solid var(--ink);background:var(--paper);padding:34px 0 44px;font-size:.9rem;color:var(--ink-2)}
+.site-foot .fcols{display:grid;gap:24px}
+@media (min-width:760px){.site-foot .fcols{grid-template-columns:2.2fr 1fr 1fr}}
+.site-foot p,.site-foot ul{max-width:none}
+.site-foot a{color:var(--ink-2)}
+.site-foot ul{list-style:none;padding:0}
+.site-foot li{margin-bottom:.4em}
+.site-foot .legal{margin-top:26px;padding-top:15px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-3)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:10px;z-index:50;background:var(--paper);padding:10px 14px;border:1px solid var(--accent)}

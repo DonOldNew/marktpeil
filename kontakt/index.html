@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt — Marktpeil</title>
+<meta name="description" content="Probelieferung oder Kriterien-Gespräch anfragen. Antwort an Werktagen innerhalb von 24 Stunden.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://donoldnew.github.io/marktpeil/kontakt/">
+<meta property="og:title" content="Kontakt — Marktpeil">
+<meta property="og:description" content="Probelieferung oder Kriterien-Gespräch anfragen. Antwort an Werktagen innerhalb von 24 Stunden.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://donoldnew.github.io/marktpeil/kontakt/">
+<meta property="og:site_name" content="Marktpeil">
+<meta property="og:locale" content="de_DE">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-head" id="head">
+  <div class="wrap bar">
+    <a class="brand" href="../">Marktpeil<span>.</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="../leistungen/">Leistungen</a>
+      <a href="../ablauf/">Ablauf</a>
+      <a href="../preise/">Preise</a>
+      <a href="../ueber-uns/">Über uns</a>
+      <a href="../beitraege/">Beiträge</a>
+      <a class="langswitch" href="../es/">¿Buscas trabajo? · Español</a>
+      <a class="btn btn-primary" href="../kontakt/">Gespräch anfragen</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h1>Probelieferung anfragen.</h1>
+    <p class="lede">Fünf Angaben genügen. Wir melden uns an Werktagen innerhalb von 24 Stunden mit einem Terminvorschlag für das Kriterien-Gespräch.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap cols c2">
+    <div>
+      <form id="leadform" method="post" action="/api/anfrage" novalidate>
+        <input type="hidden" name="formular" value="kunde-de">
+        <div class="field">
+          <label for="name">Name <span class="req">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Geschäftliche E-Mail <span class="req">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="firma">Firma <span class="req">*</span></label>
+          <input id="firma" name="firma" type="text" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label for="bedarf">Was brauchen Sie?</label>
+          <select id="bedarf" name="bedarf">
+            <option>Firmenrecherche (neue Zielliste)</option>
+            <option>Ansprechpartner-Recherche</option>
+            <option>Datenpflege im Bestand</option>
+            <option>Noch unklar — beraten Sie mich</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="menge">Gewünschte Menge pro Monat</label>
+          <select id="menge" name="menge">
+            <option>bis 500 Datensätze</option>
+            <option>500–1.200 Datensätze</option>
+            <option>mehr als 1.200 Datensätze</option>
+            <option>Einmalprojekt</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="nachricht">Nachricht <span class="small">(optional)</span></label>
+          <textarea id="nachricht" name="nachricht" placeholder="Branche, Region, Zielfunktionen — alles, was das Profil schärft."></textarea>
+        </div>
+        <div class="field">
+          <label class="consent"><input type="checkbox" name="einwilligung" required> Ich habe die <a href="../datenschutz/">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung dieser Anfrage einverstanden. <span class="req">*</span></label>
+        </div>
+        <div class="hp"><label for="ort_zusatz">Ort</label><input id="ort_zusatz" name="ort_zusatz" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary" type="submit">Anfrage senden</button>
+        <p class="formmsg" id="formmsg" role="status"></p>
+      </form>
+    </div>
+    <div>
+      <h2>Direkt</h2>
+      <p><strong>E-Mail</strong><br><a href="mailto:kontakt@marktpeil.de">kontakt@marktpeil.de</a></p>
+      
+      <p><strong>Postanschrift</strong><br>Marktpeil UG (haftungsbeschränkt)<br>⟨Strasse und Hausnummer eintragen⟩<br>⟨PLZ und Ort eintragen⟩</p>
+      <h3>Was danach passiert</h3>
+      <ol class="steps">
+        <li><strong>Antwort</strong> innerhalb von 24 Stunden an Werktagen, mit zwei Terminvorschlägen.</li>
+        <li><strong>Kriterien-Gespräch</strong> 30 Minuten, per Telefon oder Video.</li>
+        <li><strong>Probelieferung</strong> 50 Datensätze innerhalb von 48 Stunden, kostenfrei.</li>
+      </ol>
+      <p class="small">Wir rufen nicht unaufgefordert an und setzen Sie auf keine Newsletter-Liste.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p><strong>Marktpeil UG (haftungsbeschränkt)</strong><br>
+        ⟨Strasse und Hausnummer eintragen⟩<br>⟨PLZ und Ort eintragen⟩<br>
+        <a href="mailto:kontakt@marktpeil.de">kontakt@marktpeil.de</a></p>
+        <p class="small">Firmenlisten und Erstkontaktdaten für den Vertrieb. Recherchiert von einem festen Team, geprüft vor der Lieferung.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Angebot</p>
+        <ul>
+          <li><a href="../leistungen/">Leistungen</a></li>
+          <li><a href="../ablauf/">Ablauf</a></li>
+          <li><a href="../preise/">Preise</a></li>
+          <li><a href="../beitraege/">Beiträge</a></li>
+          <li><a href="../kontakt/">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow">Rechtliches</p>
+        <ul>
+          <li><a href="../impressum/">Impressum</a></li>
+          <li><a href="../datenschutz/">Datenschutz</a></li>
+          <li><a href="../es/">Trabajar con nosotros</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 Marktpeil UG (haftungsbeschränkt) · ⟨Registergericht und Registernummer eintragen⟩ · Diese Website setzt keine Cookies, lädt keine fremden Schriften und bindet kein Analysewerkzeug ein.</p>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
