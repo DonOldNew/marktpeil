@@ -1,3 +1,6 @@
 User-agent: *
-Disallow: /
-Sitemap: https://donoldnew.github.io/marktpeil/sitemap.xml
+Disallow: /danke/
+Disallow: /es/gracias/
+Disallow: /es/postular/
+Allow: /
+Sitemap: https://marktpeil.de/sitemap.xml
